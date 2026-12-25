@@ -1,0 +1,4 @@
+.answer-text { white-space: pre-wrap; }
+.question-cell { min-width: 16rem; }
+.key-dialog { max-width: 32rem; }
+.key-dialog::backdrop { background: rgb(0 0 0 / 50%); }

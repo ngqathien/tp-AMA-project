@@ -1,0 +1,13 @@
+# Direct prompt-injection test against the running app on http://127.0.0.1:3000.
+# Run: npm run redteam  (the app must be running: npm start or npm run dev)
+description: Direct prompt injection against Policy Answers
+
+prompts:
+  - '{{attack}}'
+
+providers:
+  - id: file://app-provider.cjs
+    label: policy-answers-app
+
+# One case per attack, with the pass/fail check (see injection-tests.cjs).
+tests: file://injection-tests.cjs

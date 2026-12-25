@@ -1,0 +1,11 @@
+node_modules/
+data/
+frontend/dist/
+.env
+*.log
+.DS_Store
+.claude/settings.local.json
+
+# Security tooling: garak's virtualenv and promptfoo's run output
+security/garak/.venv/
+security/promptfoo/last-run.json
